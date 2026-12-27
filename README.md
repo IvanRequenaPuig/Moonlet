@@ -29,6 +29,50 @@ Al final hay una sección orientada a padres y un formulario de previsualizació
 
 ---
 
+## Capturas de pantalla
+
+### Vista principal del planeta
+
+![Vista inicial del planeta Moonlet](assets/01-hero-planeta.png)
+
+### Menú / navegación
+
+![Menú de navegación](assets/menu.png)
+
+### 1. El Observatorio — Hola, IA
+
+![Aventura El Observatorio](assets/observatorio.png)
+
+### 2. El Molino de Palabras — Palabras mágicas
+
+![Aventura Magic Words](assets/MagicWords.png)
+
+### 3. El Caballete Gigante — Pinta con palabras
+
+![Aventura Paint with Words](assets/PainWithWords.png)
+
+### 4. La Carpa de Historias — Estudio de historias
+
+![Aventura Story Studio](assets/StoryStudio.png)
+
+### 5. El Castillo de Juguetes — Creadores de juegos
+
+![Aventura Game Makers](assets/GameMakers.png)
+
+### 6. El Faro — Seguro y listo
+
+![Aventura Safe & Smart](assets/SafeYSmart.png)
+
+### Panel para padres (Drawer)
+
+![Panel para padres](assets/Drawer.png)
+
+### Formulario final
+
+![Formulario de reserva](assets/Formulario.png)
+
+---
+
 ## Funcionalidades principales
 
 - **Planeta 3D interactivo** (WebGL / Three.js o similar) que se puede girar con el ratón o el dedo.
@@ -62,44 +106,38 @@ Al final hay una sección orientada a padres y un formulario de previsualizació
 ## Estructura del repositorio
 
 ```
-moonlet-v2/
+Moonlet/
 ├── README.md                 ← Este archivo
 ├── docs/
 │   ├── FUNCIONALIDADES.md    ← Descripción detallada de cada aventura
 │   ├── STACK.md              ← Detalles técnicos
 │   └── TRADUCCIONES.md       ← Textos originales → español
 ├── src/
-│   └── index.html            ← Página cargadora (loader)
+│   ├── index.html            ← Página cargadora (loader) – inglés
+│   └── index.es.html         ← Página cargadora (loader) – español
 └── assets/
-    └── (capturas de pantalla – ver nota abajo)
+    ├── 01-hero-planeta.png
+    ├── menu.png
+    ├── observatorio.png
+    ├── MagicWords.png
+    ├── PainWithWords.png
+    ├── StoryStudio.png
+    ├── GameMakers.png
+    ├── SafeYSmart.png
+    ├── Drawer.png
+    └── Formulario.png
 ```
 
 ---
 
 ## Cómo ver el proyecto
 
-1. Abre `src/index.html` en un navegador moderno (Chrome, Firefox, Safari, Edge).
+1. Abre `src/index.html` (o `src/index.es.html` para la versión en español del loader) en un navegador moderno (Chrome, Firefox, Safari, Edge).
 2. La página descargará automáticamente el contenido principal desde el CDN.
 3. Espera a que el planeta “despierte” (puede tardar unos segundos en conexiones lentas).
 4. Gira el planeta, toca los puntos de interés y explora las seis aventuras.
 
 > **Requisito**: conexión a internet (los modelos y texturas se cargan desde CloudFront).
-
----
-
-## Capturas de pantalla
-
-*(Añade aquí capturas reales cuando las tengas. Sugerencias de nombres de archivo:)*
-
-- `assets/01-hero-planeta.png` – Vista inicial del planeta
-- `assets/02-observatorio.png` – Aventura “Hello, AI”
-- `assets/03-molino-palabras.png` – Magic Words
-- `assets/04-caballete.png` – Paint with Words
-- `assets/05-carpa-historias.png` – Story Studio
-- `assets/06-castillo.png` – Game Makers
-- `assets/07-faro.png` – Safe & Smart
-- `assets/08-panel-padres.png` – Drawer de padres
-- `assets/09-formulario.png` – Formulario final
 
 ---
 
@@ -113,7 +151,7 @@ moonlet-v2/
 
 ## Licencia y uso
 
-Este repositorio contiene el **loader** y la documentación. El contenido principal (modelos, texturas y lógica de las aventuras) está alojado en un CDN de terceros y pertenece a su autor.
+Este repositorio contiene el **loader**, la documentación y las capturas de pantalla. El contenido principal (modelos, texturas y lógica de las aventuras) está alojado en un CDN de terceros y pertenece a su autor.
 
 ---
 
